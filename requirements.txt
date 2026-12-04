@@ -1,0 +1,7 @@
+google-genai>=1.0.0
+streamlit>=1.35.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+pytest>=8.0.0
+tzdata>=2024.1
